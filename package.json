@@ -32,7 +32,7 @@
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.0",
     "tailwindcss-animate": "^1.0.7",
-    "viem": "^2.57.14"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
